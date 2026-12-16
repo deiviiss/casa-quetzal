@@ -18,6 +18,9 @@ export const metadata: Metadata = {
   title: "Casa Quetzal Cannabis Seeds - Innovación en Genética y Sustentabilidad del Cáñamo",
   description:
     "Descubre semillas certificadas, productos derivados y un dispensario digital exclusivo. Únete a la revolución del cáñamo con Casa Quetzal Cannabis Seeds.",
+  other: {
+    "business-profile-verification": "EzFijepcE0o-3Vm622xpV5GtGUCpO0jsfqxa2pkSrEQ",
+  },
 };
 
 export default function RootLayout({
